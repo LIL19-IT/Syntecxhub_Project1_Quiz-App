@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>QUIZ — Daily Knowledge</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="masthead-title">QUIZ<span>•</span>DAILY</div>
+    <div class="masthead-meta">Knowledge Edition<br>Vol. 1 — General</div>
+  </header>
+
+  <div class="progress-row">
+    <div class="progress-track">
+      <div class="progress-fill" id="prog-fill" style="width:0%"></div>
+    </div>
+    <div class="progress-label" id="prog-label">Q 1 of 10</div>
+  </div>
+
+  <div id="quiz-screen">
+    <div class="card" id="main-card">
+
+      <div class="card-top">
+        <div class="category-tag" id="cat-tag">Science</div>
+        <div class="q-num" id="q-num">Question 1</div>
+      </div>
+
+      <div class="card-body">
+        <p class="question" id="question-text"></p>
+        <div class="options" id="options-wrap"></div>
+
+        <div class="verdict" id="verdict">
+          <div class="verdict-icon" id="verdict-icon"></div>
+          <div class="verdict-body">
+            <div class="verdict-head" id="verdict-head"></div>
+            <div class="verdict-text" id="verdict-expl"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-footer">
+        <div class="score-tally">Score: <strong id="live-score">0</strong></div>
+        <button class="btn" id="action-btn" disabled>
+          <span id="btn-text">Pick an answer</span>
+          <span class="btn-arrow">→</span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <div id="score-screen">
+    <div class="score-card">
+
+      <div class="score-header">
+        <div class="score-eyebrow">Final Score</div>
+        <div class="score-big" id="sc-big">0<sup>%</sup></div>
+        <div class="score-denom" id="sc-denom">0 of 10 correct</div>
+      </div>
+
+      <div class="score-body">
+        <p class="score-verdict-text" id="sc-title"></p>
+        <p class="score-sub" id="sc-sub"></p>
+
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-num c" id="sc-correct">0</div>
+            <div class="stat-lbl">Correct</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num w" id="sc-wrong">0</div>
+            <div class="stat-lbl">Wrong</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num p" id="sc-streak">0</div>
+            <div class="stat-lbl">Best Streak</div>
+          </div>
+        </div>
+
+        <div class="score-footer">
+          <button class="btn btn-secondary" style="flex:1" onclick="restartQuiz()">↺ Restart</button>
+          <button class="btn" style="flex:2" onclick="restartQuiz()">
+            <span>Play Again</span>
+            <span class="btn-arrow">→</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
